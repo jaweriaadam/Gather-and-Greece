@@ -20,3 +20,10 @@ A modern event management website designed to make event planning simple and con
 
 ## Project Type
 Academic / Portfolio Project
+
+## Website Preview
+
+![Home](screenshots/homepage.png)
+
+![Services](screenshots/services.png)
+
